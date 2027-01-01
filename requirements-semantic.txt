@@ -1,0 +1,7 @@
+# OPTIONAL upgrade only: real semantic embeddings (preferred mode when
+# already available locally). This downloads a large model + Chroma, so
+# only install it on unmetered data:
+#   pip install -r requirements-semantic.txt
+# The app works fully without this file (TF-IDF fallback).
+chromadb>=0.5
+sentence-transformers>=3.0

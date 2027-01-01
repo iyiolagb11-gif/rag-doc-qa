@@ -1,0 +1,15 @@
+# Secrets - keys come from environment variables only
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local vector index and caches (rebuilt from docs/ on demand)
+vector_index/
+data/
+*.pkl
